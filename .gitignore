@@ -19,3 +19,4 @@ local/
 
 # Ignore iOS intermediate build directory
 /driver-iPhoneSimulator/
+node_modules
